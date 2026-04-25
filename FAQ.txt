@@ -1,0 +1,302 @@
+Q: What is Agentic AI?
+A: Agentic AI refers to systems where an AI model is given a goal and the tools to plan and execute tasks autonomously to achieve that goal.
+
+Q: What is LangGraph?
+A: LangGraph is a library for building stateful, multi-actor applications with LLMs, used to create complex agentic workflows with loops and conditions.
+
+Q: What is an Amazon FBA Business?
+A: Fulfillment by Amazon (FBA) is a service where Amazon handles storage, packaging, and shipping for third-party sellers.
+
+Q: What is Retail Banking Collections?
+A: It is the process of recovering past-due payments from individual customers for products like credit cards, personal loans, or mortgages.
+
+Q: What is a Collection Agent Chatbot?
+A: An AI-driven assistant that helps agents by retrieving debtor history, suggesting negotiation scripts, and ensuring regulatory compliance.
+
+Q: What is Streamlit?
+A: Streamlit is an open-source Python framework used to create interactive web applications for data science and machine learning projects.
+
+Q: What is a JSON Prompt?
+A: A prompting technique that instructs an LLM to output data strictly in JSON format for better control and integration with software.
+
+Q: What is GST in the context of Amazon India?
+A: Goods and Services Tax (GST) is a mandatory indirect tax that Amazon FBA sellers must file monthly based on their sales and expenses.
+
+Q: What is the difference between a Node and an Edge in Neo4j?
+A: A Node represents an entity (like a Customer), while an Edge represents the relationship (like OWES_MONEY_TO) between two nodes.
+
+Q: What is a Vector Embedding?
+A: A numerical representation of text that captures its semantic meaning, allowing computers to compare how "similar" two ideas are.
+
+Q: What is FAISS?
+A: Facebook AI Similarity Search (FAISS) is a library for efficient similarity search and clustering of dense vectors.
+
+Q: What is a Retrieval Grader?
+A: A component in a RAG system that evaluates if the retrieved document chunks are actually relevant to the user's question.
+
+Q: What is Corrective RAG (CRAG)?
+A: A RAG architecture that uses a self-grading mechanism to trigger a web search if the local knowledge base doesn't have the answer.
+
+Q: What is a System Prompt?
+A: A high-level instruction given to an LLM to define its persona, tone, and behavioral constraints.
+
+Q: What is a Cypher Query?
+A: Cypher is Neo4j’s graph query language, designed to be intuitive and similar to SQL but optimized for relationship mapping.
+
+Q: What is Chat History Memory in LangChain?
+A: A feature that allows an AI model to remember previous parts of a conversation to maintain context in follow-up questions.
+
+Q: What is Prompt Engineering?
+A: The practice of designing and refining inputs to LLMs to get the most accurate or desired output.
+
+Q: What is the 'temperature' setting in an LLM?
+A: A parameter that controls the randomness of the output; 0 is deterministic (fixed), while higher values like 0.7 are more creative.
+
+Q: What is a Python Virtual Environment?
+A: An isolated space on your computer where you can install specific versions of libraries for a project without affecting other projects.
+
+Q: What is a .env file?
+A: A text file used to store sensitive configuration variables like API keys and database passwords safely outside the main code.
+
+Q: What is a CSV file?
+A: A Comma-Separated Values file, a simple text format used to store tabular data like Amazon sales reports.
+
+Q: What is the 'v1beta' endpoint in Google Gemini?
+A: The API endpoint used to access the latest "Frontier" models and experimental features before they move to the stable release.
+
+Q: What is a Markdown file?
+A: A lightweight markup language used for formatting text with headers, bolding, and lists, commonly used in Streamlit and GitHub.
+
+Q: What is an LLM Hallucination?
+A: When an AI model generates information that sounds confident but is factually incorrect or unsupported by data.
+
+Q: What is Semantic Search?
+A: A search method that understands the intent and meaning behind words rather than just matching exact keywords.
+
+Q: What is a Multi-Agent System?
+A: An AI setup where multiple specialized agents (e.g., a "Researcher" and a "Writer") collaborate to solve a complex task.
+
+Q: What is Tokenization?
+A: The process of breaking down text into smaller units (tokens) like words or characters that an LLM can process.
+
+Q: What is the Context Window?
+A: The maximum amount of text (tokens) an LLM can "read" and process at one single time.
+
+Q: What is Zero-Shot Prompting?
+A: Asking an LLM to perform a task without providing any previous examples in the prompt.
+
+Q: What is Few-Shot Prompting?
+A: Providing a few examples of input-output pairs in a prompt to guide the LLM toward a specific format or logic.
+
+Q: What is a Compliance Risk in Banking?
+A: The risk of legal or regulatory sanctions resulting from a bank's failure to comply with laws or industry standards.
+
+Q: What is an Amazon Seller Central Account?
+A: The web interface used by Amazon merchants to manage their inventory, orders, and business reports.
+
+Q: What is 'pip'?
+A: The standard package manager for Python, used to install and manage libraries from the Python Package Index.
+
+: What is 'Jupyter Notebook'?
+A: An interactive web-based environment used for writing and running Python code in small, manageable "cells."
+
+Q: What is a Cache in Streamlit?
+A: A mechanism to store the results of heavy computations so they don't have to be re-run every time a user clicks a button.
+
+Q: What is the 'sidebar' in a Streamlit app?
+A: A left-hand navigation area used for filters, settings, and navigation controls.
+
+Q: What is an API Endpoint?
+A: A specific URL where an API receives requests and sends back data.
+
+Q: What is a Document Loader in LangChain?
+A: A component used to import data from various sources like PDFs, URLs, or HTML files into an AI application.
+
+Q: What is Text Splitting?
+A: The process of breaking a long document into smaller "chunks" so they fit into an LLM's context window.
+
+Q: What is Chunk Overlap?
+A: Including a bit of the previous chunk in the next chunk to ensure no context is lost at the boundaries.
+
+Q: What is Cosine Similarity?
+A: A mathematical formula used to measure how similar two vectors are in a high-dimensional space.
+
+Q: What is a Knowledge Base?
+A: A centralized repository of information used by an AI system to provide grounded and accurate responses.
+
+Q: What is 'Chain of Thought' prompting?
+A: A technique that asks the LLM to explain its reasoning step-by-step before giving a final answer.
+
+Q: What is an Orchestrator?
+A: In AI, it is a master logic layer that manages the flow of tasks between different agents or tools.
+
+Q: What is 'Aura DB'?
+A: A fully managed cloud service provided by Neo4j for hosting graph databases.
+
+: What is an 'Agent Tool'?
+A: A function or API that an AI agent can "call" to perform a specific action, like searching Google or calculating tax.
+
+Q: What is the 'Self-RAG' technique?
+A: An advanced RAG method where the model critiques its own retrieved context and generated answer for quality.
+
+Q: What is an 'Upsert' in a database?
+A: A operation that updates a record if it exists or inserts a new one if it does not.
+
+Q: What is 'git'?
+A: A version control system used to track changes in code and collaborate with other developers.
+
+Q: What is a 'Repository' (Repo)?
+A: A digital folder where all the code, files, and history of a project are stored.
+
+Q: What is 'Docker'?
+A: A tool designed to make it easier to create, deploy, and run applications by using "containers."
+
+Q: What is an 'Environment Variable'?
+A: A dynamic value stored in the operating system that can affect the way running processes behave.
+
+Q: What is 'Requirement.txt'?
+A: A file that lists all the Python libraries needed to run a specific project.
+
+Q: What is 'Multimodality' in AI?
+A: The ability of an AI model to process different types of data simultaneously, such as text, images, and audio.
+
+Q: What is 'Fine-Tuning'?
+A: The process of taking a pre-trained model and further training it on a specific, smaller dataset to specialize its knowledge.
+
+Q: What is 'Inference' in AI?
+A: The process of a trained model making a prediction or generating a response based on new input.
+
+Q: What is 'Pre-training'?
+A: The initial phase where an AI model is trained on a massive dataset (like the whole internet) to learn language patterns.
+
+Q: What is 'Reinforcement Learning from Human Feedback' (RLHF)?
+A: A method used to align AI behavior with human values by rewarding the model for helpful and safe responses.
+
+Q: What is an 'Encoder'?
+A: A component of a neural network that converts input data into a meaningful numerical representation.
+
+Q: What is a 'Decoder'?
+|A: A component of a neural network that converts numerical representations back into human-readable output.
+
+Q: What is a 'Transformer' architecture?
+A: The foundational neural network design (invented by Google) that makes modern LLMs like Gemini possible.
+
+Q: What is 'Self-Attention'?
+A: A mechanism in Transformers that allows the model to weigh the importance of different words in a sentence relative to each other.
+
+Q: What is 'Prompt Injection'?
+A: A security vulnerability where a user attempts to override an AI's system instructions with malicious commands.
+
+Q: What is 'Data Scrubbing'?
+A: The process of removing personally identifiable information (PII) from a dataset before using it with AI.
+
+Q: What is 'Latency' in an AI application?
+A: The time it takes for a system to respond after a user submits a query.
+
+Q: What is 'Throughput'?
+A: The amount of data or number of requests an AI system can process in a given amount of time.
+
+Q: What is 'Scalability'?
+A: The ability of a system to handle a growing amount of work or its potential to be enlarged to accommodate that growth.
+
+Q: What is 'Serverless Computing'?
+A: A cloud model where the provider manages the server infrastructure, allowing developers to focus solely on the code.
+
+Q: What is 'NoSQL'?
+A: A type of database that stores data in formats other than traditional tables (like graphs or documents).
+
+Q: What is 'Cypher'?
+A: The query language used specifically for Neo4j databases.
+
+Q: What is a 'Directed Graph'?
+A: A graph where relationships have a specific direction (e.g., A follows B).
+
+Q: What is an 'Undirected Graph'?
+A: A graph where relationships have no direction (e.g., A is married to B).
+
+Q: What is a 'Property' in Neo4j?
+A: A key-value pair stored inside a node or a relationship (e.g., a Customer node might have a 'name' property).
+
+Q: What is 'ACID' in databases?
+A: A set of properties (Atomicity, Consistency, Isolation, Durability) that guarantee database transactions are processed reliably.
+
+Q: What is a 'Schema'?
+A: The formal structure or "blueprint" of how data is organized in a database.
+
+Q: What is 'Metadata'?
+A: Data that provides information about other data (e.g., the author and date of a PDF file).
+
+Q: What is an 'Iframe' in web development?
+A: An HTML element that allows you to nest one webpage inside another.
+
+Q: What is 'CSS'?
+A: Cascading Style Sheets, used to define the look and layout of a webpage.
+
+Q: What is 'HTML'?
+A: HyperText Markup Language, the standard language for creating webpages.
+
+Q: What is 'JavaScript'?
+A: A programming language commonly used to create interactive elements on websites.
+
+: What is 'React'?
+A: A popular JavaScript library for building user interfaces.
+
+Q: What is 'Node.js'?
+A: A runtime environment that allows you to run JavaScript on a server instead of just in a browser.
+
+Q: What is a 'Webhook'?
+A: A way for one app to provide other apps with real-time information when a specific event happens.
+
+Q: What is 'OAuth'?
+A: An open standard for access delegation, commonly used as a way for users to log in to websites using their Google or Facebook accounts.
+
+Q: What is 'Encryption'?
+A: The process of converting information into a secret code to prevent unauthorized access.
+
+Q: What is 'Decryption'?
+A: The process of converting encrypted data back into its original, readable format.
+
+Q: What is 'Two-Factor Authentication' (2FA)?
+A: A security process that requires two different forms of identification to access an account.
+
+Q: What is a 'Firewall'?
+A: A network security system that monitors and controls incoming and outgoing network traffic.
+
+Q: What is a 'Load Balancer'?
+A: A device that distributes network or application traffic across a number of servers to prevent any one server from becoming overwhelmed.
+
+Q: What is 'Cloud Computing'?
+A: The delivery of computing services—including servers, storage, and databases—over the internet.
+
+Q: What is 'SaaS'?
+A: Software as a Service, a cloud model where software is licensed on a subscription basis and hosted centrally.
+
+Q: What is 'PaaS'?
+A: Platform as a Service, a cloud model that provides a platform for developers to build, run, and manage applications.
+
+Q: What is 'IaaS'?
+A: Infrastructure as a Service, a cloud model that provides fundamental computing resources over the internet.
+
+Q: What is 'Big Data'?
+A: Extremely large datasets that may be analyzed computationally to reveal patterns, trends, and associations.
+
+Q: What is 'Data Mining'?
+A: The process of discovering patterns in large datasets involving methods at the intersection of machine learning, statistics, and database systems.
+
+Q: What is 'Data Visualization'?
+A: The graphical representation of information and data using visual elements like charts, graphs, and maps.
+
+Q: What is 'Business Intelligence' (BI)?
+A: The strategies and technologies used by enterprises for the data analysis of business information.
+
+Q: What is 'Predictive Analytics'?
+A: The use of data, statistical algorithms, and machine learning techniques to identify the likelihood of future outcomes based on historical data.
+
+Q: What is 'Prescriptive Analytics'?
+A: A type of data analytics that suggests actions to take based on the results of descriptive and predictive analytics.
+
+Q: What is an 'Exploratory Data Analysis' (EDA)?
+A: An approach to analyzing datasets to summarize their main characteristics, often using visual methods.
+
+Q: What is a 'Database Index'?
+A: A data structure that improves the speed of data retrieval operations on a database table.
